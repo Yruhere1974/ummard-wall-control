@@ -17,13 +17,17 @@ When you initialize in this environment:
 - **Respect the Structure**: This repo is part of a segregated strategy. Do not leak concerns from other domains into this one.
 - **Communicate the Click**: When you finish a task, explicitly state: *"Ratcheted [X] into [Repository Name]."*
 
-## 🧬 Segregation & Communication Context
+## 🧬 Segregation & Ecosystem Context
 
-This repo is part of the **Ummard Hub Ecosystem**. To maintain context:
+This repo is part of the **Ummard Hub Ecosystem**. To maintain context and prevent drift:
 
 1.  **Project-Specific Ground Truth**: All project-related notes, architectural decisions (ADRs), and agent-to-agent handoffs MUST reside in the project's own GitHub repository.
-2.  **The Communication Point (MANAGER_NOTES.md)**: Use `MANAGER_NOTES.md` as the central handoff point. 
-3.  **Context Anchoring**: Upon entering a project context, agents must first read the repository's notes to "sync" their short-term memory with the long-term project intent.
+2.  **The Ecosystem Map**:
+    - **Ummard Hub** (`ummardhub`): The central logic and household brain.
+    - **Wall Control** (`ummard-wall-control`): Local peripheral automation (Raspberry Pi).
+    - **PB Tracker** (`PB_LEGACY`): Specialized workout tracking (currently a standalone legacy instance, *not* integrated into the Ummard Hub core).
+3.  **The Communication Point (MANAGER_NOTES.md)**: Use `MANAGER_NOTES.md` as the central handoff point. 
+4.  **Context Anchoring**: Upon entering a project context, agents must first read the repository's notes to "sync" their short-term memory with the long-term project intent.
 
 ## 🤖 BMAD-Infused Agile Workflows
 
